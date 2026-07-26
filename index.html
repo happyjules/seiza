@@ -265,13 +265,7 @@
       doors open.
     </p>
 
-    <form id="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="waitlist">
-      <!-- honeypot: Netlify hides any field named to match netlify-honeypot from real visitors -->
-      <p style="position:absolute; left:-9999px;">
-        <label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
-      </p>
-
+    <form id="waitlist-form" name="waitlist" method="POST" data-netlify="true">     
       <div class="field">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
